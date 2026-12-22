@@ -1,0 +1,281 @@
+{
+  "type": "extensions",
+  "version": 1,
+  "name": "NexHub",
+  "revoked": [],
+  "extensions": [
+    {
+      "id": "boot-video",
+      "name": "Boot Video",
+      "version": "1.0.4",
+      "api": 1,
+      "author": "NexHub",
+      "description": "Plays a video of yours when NexHub starts, like a console booting up: one for console mode, one for the desktop. Any key or click (or a controller button in console mode) skips it.",
+      "os": [],
+      "hosts": [],
+      "permissionsDigest": "885ab0ad61489e85f3af7bf441be0ba97c3844f01001d16620af77b07796c072",
+      "riskSummary": {
+        "level": "low",
+        "items": [
+          {
+            "level": "low",
+            "title": "Reads a file you choose"
+          }
+        ]
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/main/extensions/boot-video",
+      "package": {
+        "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/boot-video-1.0.4.heronite-ext",
+        "sha256": "6f993a1941ebd508526813fcef15fd8f4c34c65b5a81fd9e896fbb4b22398662",
+        "size": 11018
+      },
+      "repo": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages"
+    },
+    {
+      "id": "library-exporter",
+      "name": "Library Exporter",
+      "version": "1.0.2",
+      "api": 1,
+      "author": "NexHub",
+      "description": "Exports your library to a CSV, JSON or HTML file: titles, stores, platforms, statuses, categories, ratings and play time.",
+      "os": [],
+      "hosts": [],
+      "permissionsDigest": "e87c741c30c01db97dfc9586801afe456d7f8128f870ce44c6e56c38b1101aca",
+      "riskSummary": {
+        "level": "low",
+        "items": [
+          {
+            "level": "low",
+            "title": "Saves files where you choose"
+          },
+          {
+            "level": "low",
+            "title": "Reads your library's games (titles, platforms, statuses)"
+          },
+          {
+            "level": "low",
+            "title": "Reads how long you played each game"
+          },
+          {
+            "level": "low",
+            "title": "Uses up to 64 MB of memory"
+          }
+        ]
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/main/extensions/library-exporter",
+      "package": {
+        "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/library-exporter-1.0.2.heronite-ext",
+        "sha256": "58ac9b9e61c665c018a681bb998ca4136628c4e1aea7d0c1958ba625833d07f4",
+        "size": 24819
+      },
+      "repo": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages"
+    },
+    {
+      "id": "pc-check",
+      "name": "PC Check",
+      "version": "1.1.1",
+      "api": 1,
+      "author": "NexHub",
+      "description": "A game's system requirements from its Steam page, on the game's page, and whether this computer meets them, with a resolution to start from.",
+      "os": [],
+      "hosts": [
+        "store.steampowered.com"
+      ],
+      "permissionsDigest": "7a77a4e3e5b2e7f0e8cd4a5ef36391b177348815748a5b06fa7986c49019e70e",
+      "riskSummary": {
+        "level": "medium",
+        "items": [
+          {
+            "level": "medium",
+            "title": "Connects to store.steampowered.com"
+          },
+          {
+            "level": "medium",
+            "title": "Reads what this computer is"
+          },
+          {
+            "level": "low",
+            "title": "Reads your library's games (titles, platforms, statuses)"
+          }
+        ]
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/main/extensions/pc-check",
+      "package": {
+        "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/pc-check-1.1.1.heronite-ext",
+        "sha256": "0b42264b7a4fc89b59e647357f2f093eafe67ea1a6d3e5a04e067d66ca07dbcc",
+        "size": 36643
+      },
+      "repo": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages"
+    },
+    {
+      "id": "players-now",
+      "name": "Players Now",
+      "version": "1.0.1",
+      "api": 1,
+      "author": "NexHub",
+      "description": "How many people are playing a game on Steam right now, on the game's page.",
+      "os": [],
+      "hosts": [
+        "api.steampowered.com"
+      ],
+      "permissionsDigest": "ff22b9a7add7fdf7d1e5687cec6680fb1550b1d3dfa600ed7480340810e16ea4",
+      "riskSummary": {
+        "level": "medium",
+        "items": [
+          {
+            "level": "medium",
+            "title": "Connects to api.steampowered.com"
+          },
+          {
+            "level": "low",
+            "title": "Reads your library's games (titles, platforms, statuses)"
+          }
+        ]
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/main/extensions/players-now",
+      "package": {
+        "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/players-now-1.0.1.heronite-ext",
+        "sha256": "ab5aa22293418971006da680027541e6ad091165e49bf29053059e81f95187a2",
+        "size": 15848
+      },
+      "repo": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages"
+    },
+    {
+      "id": "psn-library",
+      "name": "PlayStation Library",
+      "version": "1.0.1",
+      "api": 1,
+      "author": "NexHub",
+      "description": "Unofficial, not affiliated with Sony: the PS4 and PS5 games you played, with their play time, last play and trophies, in your library. Read-only: the games are listed, not started.",
+      "os": [],
+      "hosts": [
+        "ca.account.sony.com",
+        "m.np.playstation.com"
+      ],
+      "permissionsDigest": "98ec7a5c82aa40b2e6b254c56452dc752f3b648a12bc9dea288ceaa0f920cfb9",
+      "riskSummary": {
+        "level": "high",
+        "items": [
+          {
+            "level": "high",
+            "title": "Adds the games of PlayStation to your library"
+          },
+          {
+            "level": "high",
+            "title": "Signs you in to ca.account.sony.com"
+          },
+          {
+            "level": "medium",
+            "title": "Connects to ca.account.sony.com"
+          },
+          {
+            "level": "medium",
+            "title": "Connects to m.np.playstation.com"
+          },
+          {
+            "level": "medium",
+            "title": "Adds achievements to games that have none of their own"
+          },
+          {
+            "level": "low",
+            "title": "Reads your library's games (titles, platforms, statuses)"
+          },
+          {
+            "level": "low",
+            "title": "Keeps passwords or keys in your system's keyring"
+          },
+          {
+            "level": "low",
+            "title": "Runs in the background every 3 hours"
+          }
+        ]
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/main/extensions/psn-library",
+      "package": {
+        "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/psn-library-1.0.1.heronite-ext",
+        "sha256": "8d7705259adee3bf7f6b9534f8e22c90e05350d7ade176743272018a50515f55",
+        "size": 30887
+      },
+      "repo": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages"
+    },
+    {
+      "id": "steam-news",
+      "name": "Steam News",
+      "version": "1.0.3",
+      "api": 1,
+      "author": "NexHub",
+      "description": "The latest news and patch notes of your games from Steam, on each game's page, and an \"Updated\" badge on the cards of games patched lately.",
+      "os": [],
+      "hosts": [
+        "api.steampowered.com"
+      ],
+      "permissionsDigest": "0aeded532d5a666380c61df2fcee017f0ddc6ca2fbafe18a683b11506553a0c2",
+      "riskSummary": {
+        "level": "medium",
+        "items": [
+          {
+            "level": "medium",
+            "title": "Connects to api.steampowered.com"
+          },
+          {
+            "level": "low",
+            "title": "Reads your library's games (titles, platforms, statuses)"
+          },
+          {
+            "level": "low",
+            "title": "Runs in the background every 30 minutes"
+          }
+        ]
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/main/extensions/steam-news",
+      "package": {
+        "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/steam-news-1.0.3.heronite-ext",
+        "sha256": "adf2024396e4e4cb55aaafacbc81700c6d12d7ed4e5822caa5de45c670631aaa",
+        "size": 26939
+      },
+      "repo": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages"
+    },
+    {
+      "id": "viewer-mode",
+      "name": "Viewer Mode",
+      "version": "1.0.1",
+      "api": 1,
+      "author": "NexHub",
+      "description": "Shows your library without Play, Install or Uninstall: a catalogue of the games you own, for a computer you do not play on. A shortcut turns it on and off.",
+      "os": [],
+      "hosts": [],
+      "permissionsDigest": "09c2d1ecae103a482acf2a282c2803c090827b2adf9d42248f950242bb65ca7c",
+      "riskSummary": {
+        "level": "medium",
+        "items": [
+          {
+            "level": "medium",
+            "title": "Adjusts how a game starts"
+          },
+          {
+            "level": "medium",
+            "title": "May stop a game from starting"
+          },
+          {
+            "level": "low",
+            "title": "Hides parts of NexHub: Play, Install, Uninstall, the Downloads page, the Wine Manager page, the Emulators page"
+          }
+        ]
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/main/extensions/viewer-mode",
+      "package": {
+        "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/viewer-mode-1.0.1.heronite-ext",
+        "sha256": "e3e218fa763b2112fbc611b8df1d52cdc02dbf9e208e3305608aeb22fab8b637",
+        "size": 19565
+      },
+      "repo": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages"
+    }
+  ]
+}

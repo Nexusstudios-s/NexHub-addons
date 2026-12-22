@@ -1,0 +1,15 @@
+{
+  "id": "wikipedia",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "files": {
+    "source.toml": {
+      "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/wikipedia/source.toml",
+      "sha256": "c8856c36d511fc45dc111c049a8aeeb35d09c0c197b93459784e3e8774a2b54a"
+    },
+    "source.js": {
+      "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/wikipedia/source.js",
+      "sha256": "382556b0935ac6b7c20478b4fe0f1d55c4a039cc331f659d5c4482e3b1c4218e"
+    }
+  }
+}

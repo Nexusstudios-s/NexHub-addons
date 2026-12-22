@@ -1,0 +1,11 @@
+{
+  "id": "frosted-glass",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "package": {
+    "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/themes/desktop/packages/frosted-glass-1.0.2.heronite-theme",
+    "sha256": "223f1267468b123d193bf987a1db568f32e0988a7fedce23aca8983b5053ceac"
+  },
+  "preview": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/themes/desktop/frosted-glass/preview.webp",
+  "previewLight": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/themes/desktop/frosted-glass/preview-light.webp"
+}

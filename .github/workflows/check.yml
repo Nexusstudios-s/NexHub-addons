@@ -1,0 +1,30 @@
+# A pull request: the rules of scripts/addons.py pr-check, every list built
+# from the entries. It reads only (no secrets, a read-only token), and
+# add-ons are never executed. It runs the scripts as the pull request has
+# them: a change to scripts/ or .github/ needs a code owner's review
+# (CODEOWNERS), whatever this check says.
+name: check
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the entries
+        env:
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          BASE_REF: ${{ github.base_ref }}
+        run: python3 scripts/addons.py pr-check --base "origin/$BASE_REF" --author "$PR_AUTHOR"

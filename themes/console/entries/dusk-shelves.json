@@ -1,0 +1,10 @@
+{
+  "id": "dusk-shelves",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "package": {
+    "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/themes/console/packages/dusk-shelves-1.0.1.heronite-console-theme",
+    "sha256": "fea56d8f9e6810533e48dc8728d71ee9005c5cae905deb1ad34876579407a195"
+  },
+  "preview": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/themes/console/dusk-shelves/preview.webp"
+}

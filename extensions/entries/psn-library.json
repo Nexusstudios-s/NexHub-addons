@@ -1,0 +1,9 @@
+{
+  "id": "psn-library",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "package": {
+    "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/psn-library-1.0.1.heronite-ext",
+    "sha256": "8d7705259adee3bf7f6b9534f8e22c90e05350d7ade176743272018a50515f55"
+  }
+}

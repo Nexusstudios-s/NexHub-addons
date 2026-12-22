@@ -1,0 +1,15 @@
+{
+  "id": "dlsite",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "files": {
+    "source.toml": {
+      "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/dlsite/source.toml",
+      "sha256": "ad78d7a0fc8f5686f7a4f2bb389d9162f45402492373efffd8dd8b87217f3e5e"
+    },
+    "source.js": {
+      "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/dlsite/source.js",
+      "sha256": "9a1b22a73e69865c521ecfd6d3f7a6eca271680a97c58f63ae87134f74f592fa"
+    }
+  }
+}

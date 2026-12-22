@@ -1,0 +1,9 @@
+{
+  "id": "library-exporter",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "package": {
+    "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/library-exporter-1.0.2.heronite-ext",
+    "sha256": "58ac9b9e61c665c018a681bb998ca4136628c4e1aea7d0c1958ba625833d07f4"
+  }
+}

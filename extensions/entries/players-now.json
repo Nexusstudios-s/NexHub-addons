@@ -1,0 +1,9 @@
+{
+  "id": "players-now",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "package": {
+    "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/players-now-1.0.1.heronite-ext",
+    "sha256": "ab5aa22293418971006da680027541e6ad091165e49bf29053059e81f95187a2"
+  }
+}

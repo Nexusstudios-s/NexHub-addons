@@ -1,0 +1,9 @@
+{
+  "id": "boot-video",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "package": {
+    "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/boot-video-1.0.4.heronite-ext",
+    "sha256": "6f993a1941ebd508526813fcef15fd8f4c34c65b5a81fd9e896fbb4b22398662"
+  }
+}

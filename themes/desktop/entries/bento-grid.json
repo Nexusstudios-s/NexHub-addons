@@ -1,0 +1,11 @@
+{
+  "id": "bento-grid",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "package": {
+    "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/themes/desktop/packages/bento-grid-1.0.2.heronite-theme",
+    "sha256": "ae529eedb07c231cd63f21cd4a085fb9a0d4f93d52477ba107f04a4091cedd2f"
+  },
+  "preview": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/themes/desktop/bento-grid/preview.webp",
+  "previewLight": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/themes/desktop/bento-grid/preview-light.webp"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "pc-check",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "package": {
+    "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/extensions/packages/pc-check-1.1.1.heronite-ext",
+    "sha256": "0b42264b7a4fc89b59e647357f2f093eafe67ea1a6d3e5a04e067d66ca07dbcc"
+  }
+}

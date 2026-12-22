@@ -1,0 +1,10 @@
+{
+  "id": "green-arc",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "package": {
+    "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/themes/console/packages/green-arc-1.0.1.heronite-console-theme",
+    "sha256": "f92cbca483ddcd1647316ddf9b92c771f02fd955f74600f17addf17678572966"
+  },
+  "preview": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/themes/console/green-arc/preview.webp"
+}

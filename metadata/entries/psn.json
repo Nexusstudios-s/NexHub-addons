@@ -1,0 +1,15 @@
+{
+  "id": "psn",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "files": {
+    "source.toml": {
+      "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/psn/source.toml",
+      "sha256": "aae12ef75706f51c998d3849c5c4c0abbf1c2075361c88e27c78263e4aa4d144"
+    },
+    "source.js": {
+      "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/psn/source.js",
+      "sha256": "ffcd2ff8a1c85c6ff2794350926a285dd51f62ef5d245582cb4667bfce4357b1"
+    }
+  }
+}

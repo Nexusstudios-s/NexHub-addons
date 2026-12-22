@@ -1,0 +1,15 @@
+{
+  "id": "vndb",
+  "owner": "Nexusstudios-s",
+  "repository": "https://github.com/Nexusstudios-s/NexHub-addons-official-main",
+  "files": {
+    "source.toml": {
+      "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/vndb/source.toml",
+      "sha256": "e9d0a4b7436cfc1116afe9a5c15667d3a34ce7779efe79bee83323ef796c090c"
+    },
+    "source.js": {
+      "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/vndb/source.js",
+      "sha256": "7acdc1a6a4ca0a95e3b2298b82a64ddaf63aee2055750937f58b16b909a93832"
+    }
+  }
+}

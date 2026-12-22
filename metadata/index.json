@@ -1,0 +1,211 @@
+{
+  "index": 1,
+  "type": "metadata",
+  "name": "NexHub",
+  "extensions": [
+    {
+      "id": "dlsite",
+      "name": "DLsite",
+      "version": "1.0.1",
+      "api": 1,
+      "author": "lurebat",
+      "homepage": "https://www.dlsite.com",
+      "kind": "details",
+      "adult": false,
+      "description": "Unofficial, not affiliated with DLsite: reads the data behind its product pages, which may change or stop. Finds doujin and indie games by the DLsite product code (RJ01234567, VJ012345…) in their title or folder name. Pictures of products not rated for all ages are flagged adult.",
+      "fields": [
+        "description",
+        "releaseDate",
+        "developers",
+        "genres",
+        "themes",
+        "series",
+        "coverWide",
+        "hero"
+      ],
+      "applies": {
+        "to": "all",
+        "asked": "fallback"
+      },
+      "ids": {
+        "example": "RJ01234567"
+      },
+      "hosts": [
+        "www.dlsite.com"
+      ],
+      "images": [
+        "img.dlsite.jp"
+      ],
+      "settings": [],
+      "files": {
+        "source.toml": {
+          "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/dlsite/source.toml",
+          "sha256": "ad78d7a0fc8f5686f7a4f2bb389d9162f45402492373efffd8dd8b87217f3e5e",
+          "size": 1130
+        },
+        "source.js": {
+          "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/dlsite/source.js",
+          "sha256": "9a1b22a73e69865c521ecfd6d3f7a6eca271680a97c58f63ae87134f74f592fa",
+          "size": 5888
+        }
+      },
+      "repo": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/dlsite"
+    },
+    {
+      "id": "psn",
+      "name": "PlayStation Store",
+      "version": "1.0.1",
+      "api": 1,
+      "author": "NexHub",
+      "homepage": "https://store.playstation.com",
+      "kind": "details",
+      "adult": false,
+      "description": "Unofficial, not affiliated with Sony: reads the PlayStation Store's search and product pages, which may change or stop. PS4 and PS5 games found by name: description, PlayStation release date, publisher, genres, age rating, and the store's covers, background and logo.",
+      "fields": [
+        "description",
+        "releaseDate",
+        "publishers",
+        "genres",
+        "platforms",
+        "criticScore",
+        "ageRatings",
+        "cover",
+        "coverSquare",
+        "coverWide",
+        "hero",
+        "logo"
+      ],
+      "applies": {
+        "to": "all",
+        "asked": "fallback"
+      },
+      "hosts": [
+        "web.np.playstation.com",
+        "store.playstation.com"
+      ],
+      "images": [
+        "image.api.playstation.com"
+      ],
+      "settings": [
+        {
+          "label": "Store",
+          "required": false
+        },
+        {
+          "label": "Use the players' rating as the score",
+          "required": false
+        }
+      ],
+      "files": {
+        "source.toml": {
+          "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/psn/source.toml",
+          "sha256": "aae12ef75706f51c998d3849c5c4c0abbf1c2075361c88e27c78263e4aa4d144",
+          "size": 2484
+        },
+        "source.js": {
+          "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/psn/source.js",
+          "sha256": "ffcd2ff8a1c85c6ff2794350926a285dd51f62ef5d245582cb4667bfce4357b1",
+          "size": 15428
+        }
+      },
+      "repo": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/psn"
+    },
+    {
+      "id": "vndb",
+      "name": "VNDB",
+      "version": "1.0.1",
+      "api": 1,
+      "author": "NexHub",
+      "homepage": "https://vndb.org",
+      "kind": "details",
+      "adult": false,
+      "description": "The Visual Novel Database (vndb.org), for visual novels and Japanese titles: found by the Japanese, romaji or English name, or by a VNDB id such as v17. Not affiliated with VNDB.",
+      "fields": [
+        "description",
+        "releaseDate",
+        "developers",
+        "genres",
+        "themes",
+        "criticScore",
+        "cover",
+        "hero"
+      ],
+      "applies": {
+        "to": "all",
+        "asked": "fallback",
+        "game_kind": {
+          "name": "Visual novels",
+          "signals": [
+            "Visual Novel"
+          ]
+        }
+      },
+      "hosts": [
+        "api.vndb.org"
+      ],
+      "images": [
+        "t.vndb.org"
+      ],
+      "settings": [
+        {
+          "label": "Title to show",
+          "required": false
+        },
+        {
+          "label": "Use a screenshot as background",
+          "required": false
+        }
+      ],
+      "files": {
+        "source.toml": {
+          "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/vndb/source.toml",
+          "sha256": "e9d0a4b7436cfc1116afe9a5c15667d3a34ce7779efe79bee83323ef796c090c",
+          "size": 1371
+        },
+        "source.js": {
+          "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/vndb/source.js",
+          "sha256": "7acdc1a6a4ca0a95e3b2298b82a64ddaf63aee2055750937f58b16b909a93832",
+          "size": 11129
+        }
+      },
+      "repo": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/vndb"
+    },
+    {
+      "id": "wikipedia",
+      "name": "Wikipedia",
+      "version": "1.0.1",
+      "api": 1,
+      "author": "NexHub",
+      "homepage": "https://www.wikipedia.org",
+      "kind": "details",
+      "adult": false,
+      "description": "The first paragraphs of the game's Wikipedia article, in your language when there is one. Asked only when the other sources lack the game.",
+      "fields": [
+        "description",
+        "releaseDate"
+      ],
+      "applies": {
+        "to": "all",
+        "asked": "fallback"
+      },
+      "hosts": [
+        "*.wikipedia.org"
+      ],
+      "images": [],
+      "settings": [],
+      "files": {
+        "source.toml": {
+          "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/wikipedia/source.toml",
+          "sha256": "c8856c36d511fc45dc111c049a8aeeb35d09c0c197b93459784e3e8774a2b54a",
+          "size": 657
+        },
+        "source.js": {
+          "url": "https://raw.githubusercontent.com/nexusstudios-s/nexhub-addons-official-main/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/wikipedia/source.js",
+          "sha256": "382556b0935ac6b7c20478b4fe0f1d55c4a039cc331f659d5c4482e3b1c4218e",
+          "size": 3199
+        }
+      },
+      "repo": "https://github.com/Nexusstudios-s/NexHub-addons-official-main/tree/28342c14db3fc2d3a29d92a01c841a6842d16035/metadata/wikipedia"
+    }
+  ]
+}
